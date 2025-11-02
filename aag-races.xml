@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<elements>
+  <info>
+    <name>AAG – Races</name>
+    <description>Playable races from Astral Adventurer's Guide: Astral Elf, Autognome, Giff, Hadozee, Plasmoid, Thri-kreen.</description>
+    <author>Wizards of the Coast (converted)</author>
+    <update version="1.0.0">
+      <file name="aag-races.xml" url="https://raw.githubusercontent.com/SageZeMage/aurora-aag/main/aag-races.xml" />
+    </update>
+  </info>
+  <element name="Astral Elf" type="Race" source="Astral Adventurer's Guide" id="ID_AAG_RACE_ASTRAL_ELF">
+    <description>
+      <p>Astral Elf race from Astral Adventurer's Guide.</p>
+      <p>Elven lineage adapted for the astral plane; includes teleportation and starlight traits in official rules.</p>
+    </description>
+    <setters>
+      <set name="size">Medium</set>
+      <set name="speed">30 ft.</set>
+    </setters>
+    <sheet display="false" />
+  </element>
+  <element name="Autognome" type="Race" source="Astral Adventurer's Guide" id="ID_AAG_RACE_AUTOGNOME">
+    <description>
+      <p>Autognome race from Astral Adventurer's Guide.</p>
+      <p>Constructed gnome; official rules include Constructed Resilience and Built for Success traits.</p>
+    </description>
+    <setters>
+      <set name="size">Small</set>
+      <set name="speed">30 ft.</set>
+    </setters>
+    <sheet display="false" />
+  </element>
+  <element name="Giff" type="Race" source="Astral Adventurer's Guide" id="ID_AAG_RACE_GIFF">
+    <description>
+      <p>Giff race from Astral Adventurer's Guide.</p>
+      <p>Hippofolk renowned for firearms and military bearing; official rules include Firearms Mastery.</p>
+    </description>
+    <setters>
+      <set name="size">Medium</set>
+      <set name="speed">30 ft.</set>
+    </setters>
+    <sheet display="false" />
+  </element>
+  <element name="Hadozee" type="Race" source="Astral Adventurer's Guide" id="ID_AAG_RACE_HADOZEE">
+    <description>
+      <p>Hadozee race from Astral Adventurer's Guide.</p>
+      <p>Arboreal gliders; official rules include climbing/glide traits (check current errata).</p>
+    </description>
+    <setters>
+      <set name="size">Medium</set>
+      <set name="speed">30 ft.</set>
+    </setters>
+    <sheet display="false" />
+  </element>
+  <element name="Plasmoid" type="Race" source="Astral Adventurer's Guide" id="ID_AAG_RACE_PLASMOID">
+    <description>
+      <p>Plasmoid race from Astral Adventurer's Guide.</p>
+      <p>Amorphous oozefolk; official rules include Amorphous and Shape Self traits.</p>
+    </description>
+    <setters>
+      <set name="size">Small or Medium</set>
+      <set name="speed">30 ft.</set>
+    </setters>
+    <sheet display="false" />
+  </element>
+  <element name="Thri-kreen" type="Race" source="Astral Adventurer's Guide" id="ID_AAG_RACE_THRI_KREEN">
+    <description>
+      <p>Thri-kreen race from Astral Adventurer's Guide.</p>
+      <p>Mantisfolk with chitin carapace and secondary arms; official rules include Sleepless and Telepathy traits.</p>
+    </description>
+    <setters>
+      <set name="size">Medium</set>
+      <set name="speed">30 ft.</set>
+    </setters>
+    <sheet display="false" />
+  </element>
+</elements>

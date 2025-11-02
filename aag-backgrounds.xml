@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<elements>
+  <info>
+    <name>AAG – Backgrounds</name>
+    <description>Backgrounds from Astral Adventurer's Guide (Spelljammer): Astral Drifter, Wildspacer.</description>
+    <author>Wizards of the Coast (converted)</author>
+    <update version="1.0.0">
+      <file name="aag-backgrounds.xml" url="https://raw.githubusercontent.com/SageZeMage/aurora-aag/main/aag-backgrounds.xml" />
+    </update>
+  </info>
+  <element name="Astral Drifter" type="Background" source="Astral Adventurer's Guide" id="ID_AAG_BACKGROUND_ASTRAL_DRIFTER">
+    <description>
+      <p>Astral Drifter background from Astral Adventurer's Guide.</p>
+      <h4>Divine Contact</h4>
+      <p>You spent years drifting in the Astral Sea and encountered a powerful entity. This left a lingering blessing.</p>
+      <p>See published rules for specific proficiencies and feat reward; this pack includes descriptive stubs only.</p>
+    </description>
+    <sheet>
+      <description>Divine Contact.</description>
+    </sheet>
+  </element>
+  <element name="Wildspacer" type="Background" source="Astral Adventurer's Guide" id="ID_AAG_BACKGROUND_WILDSPACER">
+    <description>
+      <p>Wildspacer background from Astral Adventurer's Guide.</p>
+      <h4>Wildspace Adaptation</h4>
+      <p>You survived the perils of Wildspace aboard spelljamming craft, hardened by vacuum, vast distances, and dangers between worlds.</p>
+      <p>See published rules for skills, tools, and feat reward; this pack includes descriptive stubs only.</p>
+    </description>
+    <sheet>
+      <description>Wildspace Adaptation.</description>
+    </sheet>
+  </element>
+</elements>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<elements>
+  <info>
+    <name>AAG – Source</name>
+    <description>Source definition for Astral Adventurer's Guide (Spelljammer).</description>
+    <author>Wizards of the Coast (converted)</author>
+    <update version="1.0.0">
+      <file name="aag-source.xml" url="https://raw.githubusercontent.com/SageZeMage/aurora-aag/main/aag-source.xml" />
+    </update>
+  </info>
+  <element name="Astral Adventurer's Guide" type="Source" source="Astral Adventurer's Guide" id="ID_AAG_SOURCE_ASTRAL_ADVENTURERS_GUIDE">
+    <setters>
+      <set name="abbreviation">AAG</set>
+      <set name="url">https://dnd.wizards.com/products/spelljammer</set>
+      <set name="color">8bc6ff</set>
+    </setters>
+    <description>
+      <p>Character-building options for Spelljammer campaigns (backgrounds, races, spells, items).</p>
+    </description>
+    <rules>
+      <stat name="edition" operator="set" value="5e" />
+    </rules>
+  </element>
+</elements>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<index>
+  <info>
+    <name>Astral Adventurer's Guide (AAG) – Index</name>
+    <description>Aurora index for AAG packs (start with Source; add races/backgrounds/spells/items as separate files).</description>
+    <author>Wizards of the Coast (converted)</author>
+    <update version="1.0.0">
+      <file name="aag.index" url="https://raw.githubusercontent.com/SageZeMage/aurora-aag/main/aag.index" />
+    </update>
+  </info>
+  <files>
+    <file name="aag-source.xml" url="https://raw.githubusercontent.com/SageZeMage/aurora-aag/main/aag-source.xml" />
+    <file name="aag-backgrounds.xml" url="https://raw.githubusercontent.com/SageZeMage/aurora-aag/main/aag-backgrounds.xml" />
+    <file name="aag-races.xml" url="https://raw.githubusercontent.com/SageZeMage/aurora-aag/main/aag-races.xml" />
+  </files>
+</index>
